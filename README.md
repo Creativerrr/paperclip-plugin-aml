@@ -16,7 +16,7 @@ See `src/manifest.ts` for the full capability list and job schedules.
 ## Quick start
 
 ```bash
-git clone https://github.com/YOUR_GITHUB_USER/paperclip-plugin-aml.git
+git clone https://github.com/Creativerrr/paperclip-plugin-aml.git
 cd paperclip-plugin-aml
 npm install
 npm run build

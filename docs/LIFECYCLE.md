@@ -13,7 +13,7 @@ How to install, operate, upgrade, and remove **paperclip-plugin-aml** on a Paper
 1. **Clone** this repository and install dependencies:
 
    ```bash
-   git clone https://github.com/YOUR_GITHUB_USER/paperclip-plugin-aml.git
+   git clone https://github.com/Creativerrr/paperclip-plugin-aml.git
    cd paperclip-plugin-aml
    pnpm install   # or npm install
    pnpm run build
